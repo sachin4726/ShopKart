@@ -1,0 +1,13 @@
+backend/target/
+frontend/node_modules/
+frontend/dist/
+.env
+.idea/
+.vscode/
+*.log
+
+.vercel/
+.env*
+!.env.example
+**/target/
+**/node_modules/
